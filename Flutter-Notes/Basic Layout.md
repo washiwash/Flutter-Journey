@@ -189,3 +189,70 @@ child: Column(
 
         ),
 ```
+
+## Center - it takes a single child then position that in middle of the parent
+
+```
+ Container(
+
+                width: 100.0,
+
+                height: 100.0,
+
+                decoration: BoxDecoration(
+
+                  borderRadius: BorderRadius.circular(25.0),
+
+                  color: Colors.red,
+
+                ),
+
+                child: Center(child: Text("I'm Center")),
+
+              ),
+```
+
+## Images - you can add picture in a widget
+
+
+*when you wan to insert an image from a website*
+
+```
+Image.network(
+
+        'https://images.unsplash.com/photo-1796079041412-b4e955b591b4?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D',
+
+        height: double.infinity,
+
+        fit: BoxFit.cover,
+
+      ),
+```
+
+*inside your folder and make sure to add the added image in `pubsec.yaml`*
+*after adding it either press the download icon or run `flutter pub get`*
+*if not working close VS CODE and launch it again*
+```
+assets:
+
+   - assets/images/
+```
+
+
+```
+body: Image.asset(
+
+        'assets/images/hotel-bg.jpg',
+
+        height: double.infinity,
+
+        fit: BoxFit.cover,
+
+      ),
+```
+
+### Extensions Suggestions
+- Image Preview
+- Better Comment
+- Awesome Flutter Snippets
+- Material Icon Theme
