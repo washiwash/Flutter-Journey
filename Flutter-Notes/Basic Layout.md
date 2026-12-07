@@ -1,6 +1,6 @@
 
 # **Container** - where you put things
-.```
+
 ```
   body: Center(
         child: Container(
@@ -28,7 +28,7 @@ double.infinity - takes all the remaining spaces
 ```
 height: double.infinity,
 ```
-. 
+
 ```
 body: Center(
 
@@ -251,8 +251,61 @@ body: Image.asset(
       ),
 ```
 
-### Extensions Suggestions
+### Visual Code Extensions Suggestions
 - Image Preview
 - Better Comment
 - Awesome Flutter Snippets
 - Material Icon Theme
+
+## Stack -  is a layout widget that layers its children on top of each other
+
+```
+body: Stack(
+
+        children: [
+
+          Image.asset(
+
+            'assets/images/flutter.jpg',
+
+            fit: BoxFit.cover,
+
+            height: 300,
+
+          ),
+
+          SizedBox(height: 100, child: Center(child: Text('Sample Text'))),
+
+        ],
+
+      ),
+```
+
+
+## Padding - adding a space inside a widget
+
+```
+Padding(padding: EdgeInsetsGeometry.all(100)),
+```
+
+*use only Padding if that is your only purpose, it is less expensive for your application*
+```
+body:Padding(
+),
+
+
+```
+
+
+## Sizedbox - a empty box that only have a height and a width 
+
+```
+ SizedBox(height: 100, child: Center(child: Text('Sample Text'))),
+```
+
+## Icon - creates an Icon
+
+```
+        leading: Icon(Icons.notification_add, color: Colors.blueAccent),
+```
+## ListTile
