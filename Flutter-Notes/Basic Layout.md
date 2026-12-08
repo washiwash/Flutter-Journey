@@ -308,4 +308,58 @@ body:Padding(
 ```
         leading: Icon(Icons.notification_add, color: Colors.blueAccent),
 ```
-## ListTile
+## ListTile - a widget to display a row in a list
+
+```
+ ListTile(
+
+            leading: Icon(Icons.import_contacts),
+
+            tileColor: Colors.blue,
+
+            title: Text('Flutter'),
+
+            trailing: Text('Sample'),
+
+          ),
+```
+
+## Print - for debugging purposes
+```
+  onTap: () {
+
+              print('you clicked on something');
+
+            },
+```
+
+
+## Wrap - a widget that arrange overflowing items into a new line
+
+```
+body: Wrap(
+
+        children: [
+
+          Text(
+
+            'lorem ipsum dolor sit amet consectetur adipiscing elit amet quod dolores',
+
+          ),
+
+          Text(
+
+            'lorem ipsum dolor sit amet consectetur adipiscing elit amet quod dolores',
+
+          ),
+
+          Text(
+
+            'lorem ipsum dolor sit amet consectetur adipiscing elit amet quod dolores',
+
+          ),
+
+        ],
+
+      ),
+```
